@@ -41,22 +41,3 @@ python src\recognize.py
 
 ## Notes
 - The project uses OpenCV LBPH via `opencv-contrib-python`.
-- Update `src\aws\upload.py` with your `BUCKET_NAME` if you plan to use S3.
-
-## GitHub
-To publish this repository on GitHub:
-
-1. Create a new GitHub repo (or use `gh` CLI):
-
-```powershell
-gh repo create REPO_NAME --public --source=. --remote=origin --push
-```
-
-2. Or add remote manually and push:
-
-```powershell
-git remote add origin https://github.com/USERNAME/REPO_NAME.git
-git push -u origin main
-```
-
-Replace `REPO_NAME` and `USERNAME` accordingly.
